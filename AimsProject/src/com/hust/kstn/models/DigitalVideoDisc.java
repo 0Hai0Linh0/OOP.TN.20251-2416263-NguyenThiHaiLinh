@@ -1,6 +1,7 @@
 package com.hust.kstn.models;
 
 public class DigitalVideoDisc {
+	private static int nbDigitalVideoDiscs = 0;
 	private String title;
 	private String type;
 	private String director;
@@ -41,5 +42,7 @@ public class DigitalVideoDisc {
 		this.cost = cost;
 		this.director = director;		
 		this.length=length;
+		this.iD=String.format("%03d",nbDigitalVideoDiscs);
+		nbDigitalVideoDiscs++;
 	}
 }
