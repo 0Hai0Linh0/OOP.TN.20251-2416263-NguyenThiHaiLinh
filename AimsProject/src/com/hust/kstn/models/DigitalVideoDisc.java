@@ -42,7 +42,7 @@ public class DigitalVideoDisc {
 		this.cost = cost;
 		this.director = director;		
 		this.length=length;
-		this.iD=String.format("%03d",nbDigitalVideoDiscs);
+		this.iD=String.format("DVD%03d",nbDigitalVideoDiscs);
 		nbDigitalVideoDiscs++;
 	}
 	@Override
