@@ -8,7 +8,7 @@ public class DigitalVideoDisc {
 	private double length;
 	private String iD;
 	private double cost;
-	private int address;
+	private int address=9999;
 	public String getTitle() {
 		return title;
 	}

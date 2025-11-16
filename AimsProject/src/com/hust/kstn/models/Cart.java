@@ -52,11 +52,17 @@ public class Cart {
 	public void removeDVD(DigitalVideoDisc disc) {
 		if (itemQuantity>0) {
 			int d=disc.getAddress();
-			for (int i=d; i<itemQuantity-1; i++) {
-				itemsInCart[i]=itemsInCart[i+1].getInFo();
+			disc.setAddress(9999);
+			if (d==9999){
+				System.out.println("The disc can't be found");
 			}
-			itemQuantity--;
-			System.out.println("The disc has been removed sucessfully");
+			else{
+				for (int i=d; i<itemQuantity-1; i++) {
+					itemsInCart[i]=itemsInCart[i+1].getInFo();
+				}
+				itemQuantity--;
+				System.out.println("The disc has been removed sucessfully");
+			}
 		}
 		else {
 			System.out.println("The cart is empty");
