@@ -69,11 +69,15 @@ public class Cart {
 		return totalCost;
 	}
 	public void print() {
-		System.out.println("Tổng số sản phẩm:"+itemQuantity);
-		System.out.println("Chi phí là:"+ totalCost);
-		for (int i=0;i<itemQuantity;i++) {
-			System.out.println("Sản phẩm:"+ itemsInCart[i].getTitle() );
-			System.out.println("Giá:"+ itemsInCart[i].getCost() );
+		if (itemQuantity==0){
+			System.out.println("Your cart is empty");
+		}
+		else{
+			System.out.println("Total items:"+itemQuantity);		
+			for (int i=0;i<itemQuantity;i++) {
+				System.out.println(itemsInCart[i].toString());
+			}
+			System.out.println("Subtotal:"+ totalCost);
 		}
 	}
 }

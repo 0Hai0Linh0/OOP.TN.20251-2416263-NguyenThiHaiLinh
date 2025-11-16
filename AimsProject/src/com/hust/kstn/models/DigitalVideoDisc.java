@@ -45,4 +45,8 @@ public class DigitalVideoDisc {
 		this.iD=String.format("%03d",nbDigitalVideoDiscs);
 		nbDigitalVideoDiscs++;
 	}
+	@Override
+	public String toString(){
+		return "DVD"+"["+this.iD+"]"+"["+this.title+"]"+"["+this.cost+"]"+"["+this.director+"]"+"["+this.length+"]"+"["+this.type+"]";
+	}
 }
