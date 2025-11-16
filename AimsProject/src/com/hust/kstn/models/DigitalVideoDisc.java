@@ -1,0 +1,45 @@
+package com.hust.kstn.models;
+
+public class DigitalVideoDisc {
+	private String title;
+	private String type;
+	private String director;
+	private double length;
+	private String iD;
+	private double cost;
+	private int address;
+	public String getTitle() {
+		return title;
+	}
+	public String getType() {
+		return type;
+	}
+	public String getDirector() {
+		return director;
+	}
+	public double getLength() {
+		return length;
+	}
+	public String getID() {
+		return iD;
+	}
+	public double getCost() {
+		return cost;
+	}
+	public void setAddress(int address) {
+		this.address = address;
+	}
+	public int getAddress() {
+		return address;
+	}
+	public DigitalVideoDisc getInFo() {
+		return this;
+	}
+	public DigitalVideoDisc(String title, String type, String director, double length, double cost) {
+		this.title = title;
+		this.type = type;
+		this.cost = cost;
+		this.director = director;		
+		this.length=length;
+	}
+}
