@@ -1,0 +1,6 @@
+2.1:
+    Khi thêm phương thức addDVD(DigitalVideoDisc …discs) sẽ gây lỗi biên dịch do trùng chữ ký
+    với public void addDVD(DigitalVideoDisc[] discs). Giữ addDVD(DigitalVideoDisc …discs) sẽ
+    tiện cho người dùng hơn, vì mình có thể addDVD với số lượng tuỳ ý, vd: addDVD(disc1, disc2, disc3)
+    còn nếu dùng addDVD(DigitalVideoDisc[] discs) thì mình phải khai báo mảng trước, rồi mới gọi addDVD cho mảng, 
+    vd:DigitalVideoDisc[] a= {disc1, disc2, disc3};addDVD(tmp).

@@ -36,10 +36,19 @@ public class Cart {
 			System.out.println("The cart is almost full");
 		}
 	}
-	public void addDVD(DigitalVideoDisc[] discs){
-		
+	public void addDVD(DigitalVideoDisc ...discs){
+		for (DigitalVideoDisc disc : discs){
+			if (itemQuantity<MAX_ORDER) {
+				itemsInCart[itemQuantity]=disc.getInFo();
+				itemsInCart[itemQuantity].setAddress(itemQuantity);
+				itemQuantity++;
+				System.out.println("The disc"+disc.getInFo()+ "has been added sucessfully");
+			}
+			else {
+				System.out.println("The cart is almost full");
+			}			
+		}
 	}
-
 	public void removeDVD(DigitalVideoDisc disc) {
 		if (itemQuantity>0) {
 			int d=disc.getAddress();
