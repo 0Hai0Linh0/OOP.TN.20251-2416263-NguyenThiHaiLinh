@@ -11,7 +11,7 @@ dễ gây lỗi do nhiều ngừoi dùng IDE khác nhau, mỗi lần build là G
 
 - Trong trường hợp bạn đã lỡ commit các file tạm lên Git, nhưng sau đó bạn đã thêm chúng vào .gitignore và muốn Git
 ngừng theo dõi chúng mà không xóa khỏi máy, bạn sẽ cần thực hiện những thao tác nào?
-    git rm -r --cached .
+    git rm -r --cached .file#cái mình muốn xoá
     #xoá file đang được git theo dõi khỏi index chứ không xoá khỏi máy
     git add .
     git commit -m "......."

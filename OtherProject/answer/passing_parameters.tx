@@ -1,0 +1,20 @@
+- Tại sao sau khi chạy phương thức swap(s1,s2) thì tên của hai học sinh vẫn không
+thay đổi? Từ đó, Java là ngôn ngữ truyền tham trị hay truyền tham chiếu?
+    Vì Java là ngôn ngữ truyền tham trị, nên: ban đầu gọi new s1, s2, dữ liệu của s1, s2 được lưu
+    trong heap, (tạm gọi là s1, s2 ở trong stack lưu địa chỉ của dữ liệu đó). Khi gọi swap, có 2 (biến
+    mới) là o1,o2 được thêm vào stack. swap(s1,s2) tức là o1 trỏ vào địa chỉ mà s1 trỏ, tương tự cho o2
+    thì khi thực hiện swap nó chỉ swap địa chỉ mà o1,o2 trỏ thôi, chứ s1, s2 vẫn ở đấy.
+
+- Bạn làm thế nào để phương thức swap hoạt động (thật sự tráo đổi thông tin của hai
+đối tượng được truyền vào)?
+    public static void swap (Student o1, Student o2){
+        String tmp= o1.getName();
+        int id=o1.getStudentId();
+        o1.setName(o2.getName());
+        o1.setStudentId(o2.getStudentId());
+        o2.setName(tmp);
+        o2.setStudentId(id);
+    }
+
+- Vẽ sơ đồ minh họa cho các vùng nhớ stack và heap trong trường hợp này để chứng
+minh cách bạn đưa ra đã hoạt động đúng.
