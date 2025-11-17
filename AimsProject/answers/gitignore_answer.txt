@@ -1,0 +1,17 @@
+- Tại sao những đường dẫn trên nên được thêm vào .gitignore (nếu không thêm thì sao)? 
+    Vì nó là file sinh bởi IDE, không phải mã nguồn thật.
+    Nếu không cho vào, Git sẽ theo dõi hết những thứ này, các file này sẽ bị commit lên repo, gây khó đọc, khó theo dõi thay đổi,
+dễ gây lỗi do nhiều ngừoi dùng IDE khác nhau, mỗi lần build là Git báo thay đổi đống file không quan trọng.
+
+- Nếu sử dụng những công cụ khác để lập trình Java (như IntelliJ IDEA hoặc VSCode), những đường dẫn nào sẽ được thêm vào .gitignore?
+    vd: vscode:
+        .vscode/
+        bin/
+        ...
+
+- Trong trường hợp bạn đã lỡ commit các file tạm lên Git, nhưng sau đó bạn đã thêm chúng vào .gitignore và muốn Git
+ngừng theo dõi chúng mà không xóa khỏi máy, bạn sẽ cần thực hiện những thao tác nào?
+    git rm -r --cached .
+    #xoá file đang được git theo dõi khỏi index chứ không xoá khỏi máy
+    git add .
+    git commit -m "......."

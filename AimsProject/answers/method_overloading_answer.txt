@@ -4,3 +4,6 @@
     tiện cho người dùng hơn, vì mình có thể addDVD với số lượng tuỳ ý, vd: addDVD(disc1, disc2, disc3)
     còn nếu dùng addDVD(DigitalVideoDisc[] discs) thì mình phải khai báo mảng trước, rồi mới gọi addDVD cho mảng, 
     vd:DigitalVideoDisc[] a= {disc1, disc2, disc3};addDVD(tmp).
+2.8.2:
+    Vì tránh Diamond Problem: A có hàm abc, B và C kế thừa A override abc, D kế thừa B C, khi đó D không biết gọi abc của B hay C,
+    tránh trùng lặp, mâu thuẫn trạng thái

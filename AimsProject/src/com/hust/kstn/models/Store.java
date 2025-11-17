@@ -3,7 +3,7 @@ public class Store {
     private static int MAX_ITEMS =100;
     private int countItem=0;
     public DigitalVideoDisc []itemInStore=new DigitalVideoDisc[MAX_ITEMS];
-    	public void addDVD(DigitalVideoDisc disc) {
+    public void addDVD(DigitalVideoDisc disc) {
         if (countItem<MAX_ITEMS) {
             itemInStore[countItem]=disc.getInFo();
             itemInStore[countItem].setAddress(countItem);

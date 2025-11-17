@@ -10,7 +10,7 @@ public class Cart {
 			itemsInCart[itemQuantity]=disc.getInFo();
 			itemsInCart[itemQuantity].setAddress(itemQuantity);
 			itemQuantity++;
-			System.out.println("The disc has been added sucessfully");
+			System.out.println("The disc "+disc.getTitle()+" has been added sucessfully");
 		}
 		else {
 			System.out.println("The cart is almost full");
@@ -21,7 +21,7 @@ public class Cart {
 			itemsInCart[itemQuantity]=disc1.getInFo();
 			itemsInCart[itemQuantity].setAddress(itemQuantity);
 			itemQuantity++;
-			System.out.println("The disc"+disc1.getTitle()+ "has been added sucessfully");
+			System.out.println("The disc "+disc1.getTitle()+ " has been added sucessfully");
 		}
 		else {
 			System.out.println("The cart is almost full");
@@ -30,7 +30,7 @@ public class Cart {
 			itemsInCart[itemQuantity]=disc2.getInFo();
 			itemsInCart[itemQuantity].setAddress(itemQuantity);
 			itemQuantity++;
-			System.out.println("The disc"+disc2.getTitle()+ "has been added sucessfully");
+			System.out.println("The disc "+disc2.getTitle()+ " has been added sucessfully");
 		}
 		else {
 			System.out.println("The cart is almost full");
@@ -42,7 +42,7 @@ public class Cart {
 				itemsInCart[itemQuantity]=disc.getInFo();
 				itemsInCart[itemQuantity].setAddress(itemQuantity);
 				itemQuantity++;
-				System.out.println("The disc"+disc.getInFo()+ "has been added sucessfully");
+				System.out.println("The disc "+disc.getTitle()+ " has been added sucessfully");
 			}
 			else {
 				System.out.println("The cart is almost full");

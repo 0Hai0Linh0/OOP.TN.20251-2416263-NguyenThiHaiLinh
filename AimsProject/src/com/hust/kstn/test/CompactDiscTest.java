@@ -29,3 +29,8 @@ public class CompactDiscTest {
         cd.showCD();
     }
 }
+/* cd "/Users/linhnguyen/Documents/GitHub/OOP.TN.20251-202416263_NguyenThiHaiLinh/AimsProject"
+
+linhnguyen@192 AimsProject % javac -cp src src/com/hust/kstn/models/*.java src/com/hust/kstn/test/CompactDiscTest.java
+
+linhnguyen@192 AimsProject % java -cp src com.hust.kstn.test.CompactDiscTest */

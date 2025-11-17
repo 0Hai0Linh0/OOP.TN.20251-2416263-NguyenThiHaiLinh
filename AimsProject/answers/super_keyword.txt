@@ -1,0 +1,1 @@
+từ khoá super để gọi các phương thức hay thuộc tính của cha

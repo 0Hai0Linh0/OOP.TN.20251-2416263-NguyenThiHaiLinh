@@ -18,9 +18,7 @@ public class BookTest {
     }
 }
 /* cd "/Users/linhnguyen/Documents/GitHub/OOP.TN.20251-202416263_NguyenThiHaiLinh/AimsProject"
-linhnguyen@192 AimsProject % javac com/hust/kstn/models/*.java com/hust/kstn/test/StoreTest.java
 
-zsh: no matches found: com/hust/kstn/models/*.java
-linhnguyen@192 AimsProject % javac -cp src src/com/hust/kstn/models/*.java src/com/hust/kstn/test/StoreTest.java
+linhnguyen@192 AimsProject % javac -cp src src/com/hust/kstn/models/*.java src/com/hust/kstn/test/BookTest.java
 
-linhnguyen@192 AimsProject % java -cp src com.hust.kstn.test.StoreTest */
+linhnguyen@192 AimsProject % java -cp src com.hust.kstn.test.BookTest */
