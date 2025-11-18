@@ -3,6 +3,6 @@ bin/
 build/
 out/
 .DS_Store
-*.DS_Store
+**.DS_Store
 *.log
 *.tmp
